@@ -1,0 +1,645 @@
+{
+  "examen": "DAPC tipo test (examen final, en papel)",
+  "persona": {
+    "nombre": "Brandon Alejandro Stambuk",
+    "github": "BrandonStambuk",
+    "identificador": "BrandonStambuk"
+  },
+  "fecha": "2026-12-11",
+  "sesiones": "1-16",
+  "total": 40,
+  "correctas": 35,
+  "porcentaje": 87.5,
+  "aprobado": true,
+  "umbral": 80,
+  "origen": "Hoja de preguntas en PDF con las opciones marcadas.",
+  "preguntas": [
+    {
+      "numero": 1,
+      "id": "DAPC-ES-011",
+      "sesiones": [
+        1
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "B"
+      ],
+      "correctas": [
+        "B"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 2,
+      "id": "DAPC-ES-001",
+      "sesiones": [
+        1
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "B"
+      ],
+      "correctas": [
+        "B"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 3,
+      "id": "DAPC-ES-008",
+      "sesiones": [
+        1
+      ],
+      "tipo": "multiple",
+      "marcadas": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctas": [
+        "A",
+        "B",
+        "C"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 4,
+      "id": "DAPC-ES-014",
+      "sesiones": [
+        2
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "B"
+      ],
+      "correctas": [
+        "B"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 5,
+      "id": "DAPC-ES-017",
+      "sesiones": [
+        2
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "D"
+      ],
+      "correctas": [
+        "D"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 6,
+      "id": "DAPC-ES-021",
+      "sesiones": [
+        3,
+        5
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "B"
+      ],
+      "correctas": [
+        "B"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 7,
+      "id": "DAPC-ES-018",
+      "sesiones": [
+        3,
+        5
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "A"
+      ],
+      "correctas": [
+        "A"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 8,
+      "id": "DAPC-ES-028",
+      "sesiones": [
+        3
+      ],
+      "tipo": "multiple",
+      "marcadas": [
+        "A",
+        "B"
+      ],
+      "correctas": [
+        "A",
+        "B"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 9,
+      "id": "DAPC-ES-039",
+      "sesiones": [
+        4,
+        6
+      ],
+      "tipo": "multiple",
+      "marcadas": [
+        "A",
+        "B"
+      ],
+      "correctas": [
+        "A",
+        "B"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 10,
+      "id": "DAPC-ES-040",
+      "sesiones": [
+        4,
+        6
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "C"
+      ],
+      "correctas": [
+        "C"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 11,
+      "id": "DAPC-ES-037",
+      "sesiones": [
+        4,
+        6
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "B"
+      ],
+      "correctas": [
+        "B"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 12,
+      "id": "DAPC-ES-020",
+      "sesiones": [
+        3,
+        5
+      ],
+      "tipo": "multiple",
+      "marcadas": [
+        "B",
+        "C"
+      ],
+      "correctas": [
+        "A",
+        "B",
+        "C"
+      ],
+      "acierto": false
+    },
+    {
+      "numero": 13,
+      "id": "DAPC-ES-024",
+      "sesiones": [
+        3,
+        5
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "C"
+      ],
+      "correctas": [
+        "B"
+      ],
+      "acierto": false
+    },
+    {
+      "numero": 14,
+      "id": "DAPC-ES-045",
+      "sesiones": [
+        6
+      ],
+      "tipo": "single",
+      "marcadas": [],
+      "correctas": [
+        "A"
+      ],
+      "acierto": false,
+      "nota": "Sin respuesta."
+    },
+    {
+      "numero": 15,
+      "id": "DAPC-ES-043",
+      "sesiones": [
+        6
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "B"
+      ],
+      "correctas": [
+        "B"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 16,
+      "id": "DAPC-ES-033",
+      "sesiones": [
+        6
+      ],
+      "tipo": "multiple",
+      "marcadas": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "correctas": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 17,
+      "id": "DAPC-ES-052",
+      "sesiones": [
+        7
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "B"
+      ],
+      "correctas": [
+        "B"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 18,
+      "id": "DAPC-ES-050",
+      "sesiones": [
+        7
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "D"
+      ],
+      "correctas": [
+        "D"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 19,
+      "id": "DAPC-ES-055",
+      "sesiones": [
+        7
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "B"
+      ],
+      "correctas": [
+        "B"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 20,
+      "id": "DAPC-ES-061",
+      "sesiones": [
+        8
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "B"
+      ],
+      "correctas": [
+        "B"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 21,
+      "id": "DAPC-ES-058",
+      "sesiones": [
+        8
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "B"
+      ],
+      "correctas": [
+        "B"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 22,
+      "id": "DAPC-ES-073",
+      "sesiones": [
+        9
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "B"
+      ],
+      "correctas": [
+        "B"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 23,
+      "id": "DAPC-ES-071",
+      "sesiones": [
+        9
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "B"
+      ],
+      "correctas": [
+        "B"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 24,
+      "id": "DAPC-ES-069",
+      "sesiones": [
+        9
+      ],
+      "tipo": "multiple",
+      "marcadas": [
+        "A",
+        "B"
+      ],
+      "correctas": [
+        "A",
+        "B"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 25,
+      "id": "DAPC-ES-082",
+      "sesiones": [
+        10
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "D"
+      ],
+      "correctas": [
+        "D"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 26,
+      "id": "DAPC-ES-075",
+      "sesiones": [
+        10
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "D"
+      ],
+      "correctas": [
+        "D"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 27,
+      "id": "DAPC-ES-077",
+      "sesiones": [
+        10
+      ],
+      "tipo": "multiple",
+      "marcadas": [
+        "A",
+        "B"
+      ],
+      "correctas": [
+        "A",
+        "B"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 28,
+      "id": "DAPC-ES-091",
+      "sesiones": [
+        11
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "A"
+      ],
+      "correctas": [
+        "A"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 29,
+      "id": "DAPC-ES-083",
+      "sesiones": [
+        11
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "A"
+      ],
+      "correctas": [
+        "C"
+      ],
+      "acierto": false
+    },
+    {
+      "numero": 30,
+      "id": "DAPC-ES-092",
+      "sesiones": [
+        11
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "B"
+      ],
+      "correctas": [
+        "B"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 31,
+      "id": "DAPC-ES-094",
+      "sesiones": [
+        12
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "B"
+      ],
+      "correctas": [
+        "B"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 32,
+      "id": "DAPC-ES-100",
+      "sesiones": [
+        12
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "B"
+      ],
+      "correctas": [
+        "B"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 33,
+      "id": "DAPC-ES-101",
+      "sesiones": [
+        13
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "B"
+      ],
+      "correctas": [
+        "B"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 34,
+      "id": "DAPC-ES-103",
+      "sesiones": [
+        13
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "B"
+      ],
+      "correctas": [
+        "B"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 35,
+      "id": "DAPC-ES-105",
+      "sesiones": [
+        14
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "B"
+      ],
+      "correctas": [
+        "B"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 36,
+      "id": "DAPC-ES-106",
+      "sesiones": [
+        14
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "B"
+      ],
+      "correctas": [
+        "B"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 37,
+      "id": "DAPC-ES-109",
+      "sesiones": [
+        15
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "A"
+      ],
+      "correctas": [
+        "A"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 38,
+      "id": "DAPC-ES-110",
+      "sesiones": [
+        15
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "A"
+      ],
+      "correctas": [
+        "A"
+      ],
+      "acierto": true
+    },
+    {
+      "numero": 39,
+      "id": "DAPC-ES-115",
+      "sesiones": [
+        16
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "A"
+      ],
+      "correctas": [
+        "B"
+      ],
+      "acierto": false
+    },
+    {
+      "numero": 40,
+      "id": "DAPC-ES-117",
+      "sesiones": [
+        16
+      ],
+      "tipo": "single",
+      "marcadas": [
+        "B"
+      ],
+      "correctas": [
+        "B"
+      ],
+      "acierto": true
+    }
+  ]
+}
